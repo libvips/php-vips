@@ -756,4 +756,6 @@ abstract class ImageAutodoc extends VipsObject
 {
     abstract public function __set(string $name, $value);
     abstract public function __get(string $name);
+    abstract public function __call(string $name, array $arguments);
+    abstract public static function __callStatic(string $name, array $arguments);
 }

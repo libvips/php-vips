@@ -272,6 +272,8 @@ def generate_auto_doc(filename):
         f.write('{\n')
         f.write('    abstract public function __set(string $name, $value);\n')
         f.write('    abstract public function __get(string $name);\n')
+        f.write('    abstract public function __call(string $name, array $arguments);\n')
+        f.write('    abstract public static function __callStatic(string $name, array $arguments);\n')
         f.write('}\n')
 
 
